@@ -42,3 +42,8 @@ Trivy (imagem/IaC/SCA), Semgrep (SAST), Gitleaks (secrets), Checkov (IaC), OPA/C
 MIT
 # devsecops-toolkit
 Toolkit de DevSecOps: pipelines CI/CD com security gates, IaC com Terraform, scanners SAST/SCA/secret, políticas OPA e hardening de containers.
+
+
+## Sobre a publicacao
+
+Este projeto foi construido e publicado como referencia de arquitetura para a comunidade, refletindo padroes e decisoes tecnicas aplicados na pratica profissional (sem reproduzir codigo ou dados de projetos proprietarios).
